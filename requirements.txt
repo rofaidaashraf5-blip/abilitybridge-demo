@@ -1,0 +1,11 @@
+# AbilityBridge demo — CPU-only, kept as small as the two deployed modules allow.
+# The +cpu wheels come from PyTorch's own index so no CUDA libraries are pulled in.
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+torch==2.14.1+cpu
+torchvision==0.29.2+cpu
+ultralytics==8.4.239
+numpy==1.26.4
+opencv-python-headless==4.11.0.86
+pillow==12.3.0
+streamlit==1.65.0
